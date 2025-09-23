@@ -2,11 +2,11 @@
 # Log Monitor Exercise
 
 ## First steps
-# google https code and top ones -> 200, 300, 400, 500
-# 200 -> success code 
-# 300 -> redirection
-# 400 -> access denied (client side) -> 403, 404, 402
-# 500 -> server side (application side)
+google https code and top ones -> 200, 300, 400, 500
+200 -> success code 
+300 -> redirection
+400 -> access denied (client side) -> 403, 404, 402
+500 -> server side (application side)
 
 ## Problem Statement
 Your web application is experiencing intermittent server errors, and you need to be notified immediately when HTTP 500 errors occur. Manual log checking is inefficient and delays response time. You need an automated solution that monitors server logs in real-time and sends email alerts whenever a 500 error is detected, helping you respond quickly to critical issues.
