@@ -1,0 +1,9 @@
+# simple login
+ssh 43.204.105.251
+
+# scp
+scp [options] source destination
+
+scp filename.txt username@hostname:path
+scp filename.txt ec2-user@43.204.105.251:/home/ec2-user
+

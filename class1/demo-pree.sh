@@ -26,4 +26,3 @@ while true; do
   echo "Main process still running..."
   sleep 15
 done
-
